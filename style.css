@@ -1,0 +1,164 @@
+/* ----------- Base Styles ----------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #f9fbff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  margin: 0;
+}
+
+h1 {
+  color: #1b1b1b;
+  margin-bottom: 25px;
+  font-size: 32px;
+  text-align: center;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 1000px;
+}
+
+/* ----------- Input Section ----------- */
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1 1 200px;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 160px;
+}
+
+button {
+  padding: 12px 20px;
+  /* background: #007bff; */
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* ----------- Table Section ----------- */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  margin-top: 10px;
+  min-width: 600px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 14px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+th {
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(90deg,#b02a37,#1b1b1b);
+
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #eaf3ff;
+}
+
+/* ----------- Total + Clear ----------- */
+.total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 20px;
+  font-size: 20px;
+  padding-right: 10px;
+}
+
+.clear-btn {
+  background: linear-gradient(90deg,#b02a37,#1b1b1b);
+  color: white;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.clear-btn:hover {
+  background: #b02a37;
+}
+
+/* ----------- Responsive Design ----------- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  table {
+    font-size: 16px;
+    min-width: 500px;
+  }
+
+  input {
+    flex: 1 1 100%;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .total {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  table {
+    font-size: 15px;
+    min-width: 400px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+}
+@media (max-width: 768px) {
+    .expenseTable tr{
+        font-size: 14px;
+    }
+}
